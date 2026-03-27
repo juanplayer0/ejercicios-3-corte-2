@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/exam_tracker.dir/exam_tracker.cpp.o -o exam_tracker 

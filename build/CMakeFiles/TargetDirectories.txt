@@ -1,0 +1,6 @@
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/authentication_manager.dir
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/exam_tracker.dir
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/square_code.dir
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/bank_account.dir
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/edit_cache.dir
+/home/jplayer0/tarea_2_corte/ejercicios_3/build/CMakeFiles/rebuild_cache.dir

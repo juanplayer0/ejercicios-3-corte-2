@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/authentication_manager.dir/authentication_manager.cpp.o -o authentication_manager 
